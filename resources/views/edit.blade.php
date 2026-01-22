@@ -11,16 +11,16 @@
         @csrf
         @method('PUT') 
         <label for="">ID</label>
-        <input type="number" name="id"><br />
+        <input type="number" name="id" value="{{ $data->id }}" id=""><br />
         <label for="">Nama</label>
-        <input type="text" name="nama" required><br>
+        <input type="text" name="nama" value="{{ $data->nama }}" required><br>
         <label for="">Umur</label>
-        <input type="number" name="umur" required><br />
+        <input type="number" name="umur" value="{{ $data->umur }}" required><br />
         <label for="">Alamat</label>
-        <input type="text" name="alamat" required><br />
+        <input type="text" name="alamat" value="{{ $data->alamat }}" required><br />
         <label for="">No Telp</label>
-        <input type="tel" name="notelp" required><br />
-        <input type="submit" name="add" id="">
+        <input type="tel" name="no_telp" value="{{ $data->no_telp }}" required><br />
+        <input type="submit" name="add" id="" value="update data">
     </form>
 </body>
 </html>

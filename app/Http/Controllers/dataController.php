@@ -70,13 +70,8 @@ class dataController extends Controller
             "no_telp" => "required"
         ]);
 
-        $data = Data::findOrFail($id);
-        $data->update([
-            "nama" => $request->nama,
-            "umur" => $request->umur,
-            "alamat" => $request->alamat,
-            "notelp" => $request->no_telp
-        ]);
+        $data = Data::find($id);
+        $data->update($request->all());
 
         return redirect()->route("halaman")->with('success', 'data berhasil di update!');
     }
